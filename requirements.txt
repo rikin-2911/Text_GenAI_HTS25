@@ -1,7 +1,4 @@
-pip==25.0.1
-pip install --upgrade streamlit
-streamlit==1.25.0
-torch==2.1.0+cpu
-numpy==1.23.5
--f https://download.pytorch.org/whl/torch_stable.html
-torchtext
+streamlit
+langchain_core
+langchain_community
+langchain_ollama
